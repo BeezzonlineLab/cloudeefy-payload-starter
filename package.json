@@ -6,19 +6,19 @@
     "dev": "next dev",
     "build": "next build",
     "start": "HOSTNAME=0.0.0.0 PORT=3000 node .next/standalone/server.js",
-    "payload": "cross-env PAYLOAD_CONFIG_PATH=src/payload.config.ts payload --use-swc",
+    "payload": "PAYLOAD_CONFIG_PATH=src/payload.config.ts payload --use-swc",
     "migrate": "npm run payload -- migrate"
   },
   "dependencies": {
     "@payloadcms/db-postgres": "3.94.2",
     "@payloadcms/next": "3.94.2",
     "@payloadcms/storage-s3": "3.94.2",
-    "cross-env": "10.1.0",
     "next": "16.4.6",
     "payload": "3.94.2",
     "react": "19.2.0",
     "react-dom": "19.2.0"
   },
+  "overrides": { "dompurify": "3.5.1" },
   "devDependencies": {
     "@swc-node/register": "^1.12.1",
     "@types/node": "22.19.0",
